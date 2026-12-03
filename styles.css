@@ -310,3 +310,5 @@
 .tour-actions button:disabled{opacity:.45;cursor:not-allowed}
 .tour-highlight{position:relative!important;z-index:70!important;outline:3px solid #e8c982!important;outline-offset:5px!important;box-shadow:0 0 0 9999px #07150dc2!important;border-radius:8px}
 @media(max-width:600px){.tour-panel{right:14px;bottom:14px;padding:17px}.tour-panel h2{font-size:1.25rem}}
+
+.price-range-field{display:flex;flex-direction:column;gap:5px}.price-range-field>span{font-size:.8rem;font-weight:700;color:var(--pine)}.price-range-field>small{font-size:.72rem;color:var(--muted)}.price-range-inputs{margin:0}
