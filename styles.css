@@ -314,3 +314,5 @@
 .price-range-field{display:flex;flex-direction:column;gap:5px}.price-range-field>span{font-size:.8rem;font-weight:700;color:var(--pine)}.price-range-field>small{font-size:.72rem;color:var(--muted)}.price-range-inputs{margin:0}
 
 .gift-quantity,.details-quantity{font-size:.82rem;color:var(--muted);margin:0 0 10px}.details-quantity{font-weight:700;color:var(--pine)}
+
+.quantity-field{display:flex;flex-direction:column;gap:8px}.quantity-unlimited-option{display:flex;align-items:center;gap:7px;font-size:.78rem!important;color:var(--muted)!important}.quantity-unlimited-option input{width:auto;min-height:0;margin:0;accent-color:var(--pine)}.quantity-field>label:first-child input:disabled{opacity:.55;cursor:not-allowed}
