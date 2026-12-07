@@ -312,3 +312,5 @@
 @media(max-width:600px){.tour-panel{right:14px;bottom:14px;padding:17px}.tour-panel h2{font-size:1.25rem}}
 
 .price-range-field{display:flex;flex-direction:column;gap:5px}.price-range-field>span{font-size:.8rem;font-weight:700;color:var(--pine)}.price-range-field>small{font-size:.72rem;color:var(--muted)}.price-range-inputs{margin:0}
+
+.gift-quantity,.details-quantity{font-size:.82rem;color:var(--muted);margin:0 0 10px}.details-quantity{font-weight:700;color:var(--pine)}
